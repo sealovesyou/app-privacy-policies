@@ -33,12 +33,25 @@
       max-width: 760px;
       margin: 0 auto;
     }
+    .topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
     .brand {
       color: var(--gold);
       font-size: 13px;
       letter-spacing: 0.16em;
       font-weight: 700;
     }
+    .lang {
+      margin: 0;
+      color: #d8c7a4;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .lang a { color: var(--gold); text-decoration: none; }
     h1 {
       margin: 8px 0 6px;
       font-size: 28px;
@@ -99,7 +112,10 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="brand">FavNote</div>
+      <div class="topline">
+        <div class="brand">FavNote</div>
+        <p class="lang">日本語 · <a href="favnote-support-en.html">English</a></p>
+      </div>
       <h1>サポート</h1>
       <p>記録は端末の中に残す、自分用のノートアプリです。</p>
     </div>
